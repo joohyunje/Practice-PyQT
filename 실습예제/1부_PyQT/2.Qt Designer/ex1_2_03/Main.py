@@ -10,6 +10,8 @@ class Form(base_class, form_class):
     def __init__(self):
         super().__init__()
         self.setupUi(self)
+        print(form_class)
+        print(base_class)
 
 
 if __name__ == '__main__':
