@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>370</width>
-    <height>204</height>
+    <width>513</width>
+    <height>313</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -90,12 +90,16 @@ image-position: left;</string>
     <property name="styleSheet">
      <string notr="true">background-image: url(:/icon/images/pattern.png);
 font: 75 18pt &quot;Aharoni&quot;;
+font-weight: bold;
 color: rgb(0, 0, 0);
 </string>
     </property>
     <property name="text">
      <string>background
 image</string>
+    </property>
+    <property name="textFormat">
+     <enum>Qt::AutoText</enum>
     </property>
     <property name="alignment">
      <set>Qt::AlignBottom|Qt::AlignHCenter</set>

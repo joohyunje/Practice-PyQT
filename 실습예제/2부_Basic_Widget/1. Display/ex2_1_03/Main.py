@@ -3,12 +3,21 @@ from PyQt5.QtWidgets import *
 from PyQt5.QtGui import *
 
 GUI_FILE_NAME = "gui"
+RESOURCE_FILE_NAME = "res"
+
 subprocess.run([
     sys.executable,          
     '-m', 'PyQt5.uic.pyuic', 
     '-x', f'{GUI_FILE_NAME}.ui', 
     '-o', f'{GUI_FILE_NAME}.py'
 ])
+
+subprocess.run([          
+    'pyrcc5', 
+    f'{RESOURCE_FILE_NAME}.qrc', 
+    '-o', f'{RESOURCE_FILE_NAME}_rc.py'
+])
+
 from gui import Ui_MainWindow
 
 

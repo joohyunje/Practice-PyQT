@@ -18,12 +18,21 @@ class Form(QMainWindow, Ui_MainWindow):
         self.setupUi(self)
 
         # 시그널/슬롯 연결
+        self.btnHello.clicked.connect(self.print_hello)
+        self.btnWorld.clicked.connect(self.print_world)
+
+        print(type(self))
+        print(type(self.btnHello))
+        print(type(self.btnHello.clicked))
+        print(type(self.btnHello.clicked.connect))
+        print(type(self.print_hello))
 
     def print_hello(self):
         self.lblMsg.setText("Hello")
 
     def print_world(self):
         self.lblMsg.setText("World")
+
 
 
 if __name__ == '__main__':

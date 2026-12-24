@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>221</width>
-    <height>130</height>
+    <width>673</width>
+    <height>502</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -23,8 +23,14 @@
       <height>71</height>
      </rect>
     </property>
+    <property name="frameShape">
+     <enum>QFrame::NoFrame</enum>
+    </property>
     <property name="text">
      <string/>
+    </property>
+    <property name="pixmap">
+     <pixmap resource="res.qrc">:/icon/images/setting.png</pixmap>
     </property>
    </widget>
    <widget class="QLabel" name="label_2">
@@ -42,6 +48,8 @@
    </widget>
   </widget>
  </widget>
- <resources/>
+ <resources>
+  <include location="res.qrc"/>
+ </resources>
  <connections/>
 </ui>
